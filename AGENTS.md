@@ -178,4 +178,14 @@ concise, imperative commit message in the style of recent commits. Without
 an established style, use `scope: description` with the affected component
 as scope. Split unrelated changes when preparing commits.
 
+## Format edited 1C modules
+
+- After editing 1C source, run the shared formatter on the changed `.bsl` or
+  `.1s` files before the project's source checks. Use `pdm run -p .dev format-bsl`
+  where provided, or `python <workspace>/Others/dev-utils/format-bsl.py`.
+- Preview the diff, apply the formatting related to your edits, and review
+  the result. Use `--write` when the whole formatting diff for a file is in
+  scope. Keep formatting in unrelated code and in fixtures where whitespace
+  is part of the test. If formatting cannot be applied, report why.
+
 <!-- agent-rules:end -->

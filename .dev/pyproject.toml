@@ -1,0 +1,21 @@
+[project]
+name = "tree-sitter-bsl-dev"
+version = "0.0.0"
+requires-python = ">=3.10"
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3 :: Only",
+]
+
+[dependency-groups]
+dev = [
+    "-e file:///${PROJECT_ROOT}/..#egg=tree-sitter-bsl",
+    "tree-sitter~=0.24",
+    "setuptools>=70.1",
+    "wheel",
+    "packaging",
+    "pip",
+]
+
+[tool.pdm]
+distribution = false

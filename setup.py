@@ -32,9 +32,7 @@ class Build(build):
         for grammar in ("bsl", "sdbl"):
             query_dir = path.join("grammars", grammar, "queries")
             if path.isdir(query_dir):
-                dest = path.join(
-                    self.build_lib, "tree_sitter_bsl", "queries", grammar
-                )
+                dest = path.join(self.build_lib, "tree_sitter_bsl", "queries", grammar)
                 self.copy_tree(query_dir, dest)
         super().run()
 
@@ -68,5 +66,5 @@ setup(
         "build": Build,
         "bdist_wheel": BdistWheel,
     },
-    zip_safe=False
+    zip_safe=False,
 )

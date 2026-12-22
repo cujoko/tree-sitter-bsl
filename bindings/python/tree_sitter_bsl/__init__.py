@@ -1,6 +1,7 @@
 import tree_sitter
+
 from ._binding import language, sdbl_language
-from ._version import __version__
+from ._version import __version__ as __version__
 
 
 def Language():
